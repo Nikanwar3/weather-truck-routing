@@ -1,0 +1,185 @@
+.app {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+header {
+  padding: 0.75rem 1.5rem;
+  border-bottom: 1px solid #e2e2e2;
+  background: #fff;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+header p {
+  margin: 0.15rem 0 0;
+  color: #666;
+  font-size: 0.85rem;
+}
+
+.layout {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+aside {
+  width: 340px;
+  min-width: 300px;
+  overflow-y: auto;
+  padding: 1rem;
+  background: #fafafa;
+  border-right: 1px solid #e2e2e2;
+}
+
+main {
+  flex: 1;
+  position: relative;
+}
+
+.map,
+.map-placeholder {
+  width: 100%;
+  height: 100%;
+}
+
+.map-placeholder {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #999;
+  font-size: 1rem;
+}
+
+.trip-form {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+}
+
+.trip-form h2 {
+  margin: 0 0 0.25rem;
+  font-size: 1.05rem;
+}
+
+.trip-form label {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  font-size: 0.8rem;
+  color: #444;
+}
+
+.trip-form input,
+.trip-form select {
+  padding: 0.4rem 0.5rem;
+  font-size: 0.9rem;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+.trip-form button {
+  margin-top: 0.4rem;
+  padding: 0.55rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #fff;
+  background: #1d6fd6;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.trip-form button:disabled {
+  background: #9bb9e0;
+  cursor: wait;
+}
+
+.error-banner {
+  margin-top: 0.75rem;
+  padding: 0.6rem;
+  background: #fde8e8;
+  color: #a3281e;
+  border-radius: 4px;
+  font-size: 0.85rem;
+}
+
+.route-cards {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  margin-top: 1rem;
+}
+
+.route-card {
+  text-align: left;
+  background: #fff;
+  border: 2px solid #ddd;
+  border-radius: 6px;
+  padding: 0.6rem 0.75rem;
+  cursor: pointer;
+  font: inherit;
+}
+
+.route-card.selected {
+  border-color: #1d6fd6;
+}
+
+.route-card.recommended {
+  background: #f1f9f1;
+}
+
+.route-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.badge {
+  background: #2e9e4f;
+  color: #fff;
+  font-size: 0.65rem;
+  padding: 0.15rem 0.4rem;
+  border-radius: 999px;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+
+.route-stat {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.78rem;
+  padding: 0.1rem 0;
+  color: #555;
+}
+
+.heatmap-slider {
+  margin-top: 1rem;
+  padding-top: 0.75rem;
+  border-top: 1px solid #e2e2e2;
+  font-size: 0.8rem;
+}
+
+.heatmap-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  cursor: pointer;
+}
+
+.slider-row {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.5rem;
+}
+
+.slider-row input[type="range"] {
+  flex: 1;
+}
