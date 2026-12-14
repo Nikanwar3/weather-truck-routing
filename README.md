@@ -1,7 +1,7 @@
 # Weather-Aware Truck Routing
 
 A React + Django app that helps a truck driver pick the safest route between
-two points by balancing weather risk (wind/rain/snow along the corridor),
+two points by balancing weather risk (wind/rain/snow along the corridor),.
 load weight, and travel time.
 
 ## How it works
